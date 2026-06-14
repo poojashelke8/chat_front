@@ -3,7 +3,7 @@ import Chat_People from './Chat_People'
 import Chat_screen from './Chat_screen'
 
 const Chat_main = () => {
-  const [selectedUser, setSelectedUser] = useState(null)
+  const [selectedUser, setSelectedUser] = useState()
 
   return (
     <div className="container-fluid p-0">
